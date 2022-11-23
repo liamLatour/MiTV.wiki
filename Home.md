@@ -1,1 +1,1 @@
-Welcome to the MiTV wiki!
+Here you can find documentation for the various functionalities of this project
